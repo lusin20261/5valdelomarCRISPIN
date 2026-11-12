@@ -1,5 +1,5 @@
-a=imput("ingresa un numero")
-b=imput("ingresa el segudo numero")
+a=input("ingresa un numero")
+b=input("ingresa el segudo numero")
 a=int(a)
 b=int(b)
 print("la multiplicacion es:",a*b)
