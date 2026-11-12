@@ -1,0 +1,8 @@
+a=imput("ingresa un numero")
+b=imput("ingresa el segudo numero")
+a=int(a)
+b=int(b)
+print("la multiplicacion es:",a*b)
+print("la divicion es:",a/b)
+print("la suma es:",a+b)
+print("la resta es:",a-b)
